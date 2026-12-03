@@ -1,5 +1,8 @@
 # SVM Kinetic Compliance & Atomic DvP — Architecture Decision Records
 
+[![CI](https://github.com/DanRows/svm-kinetic-compliance-adr/actions/workflows/ci.yml/badge.svg)](https://github.com/DanRows/svm-kinetic-compliance-adr/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
 Clean-room Architecture Decision Records (ADRs), formal threat models, and synthetic Compute Unit (CU) / packet-size budget models for **synchronous compliance enforcement** and **atomic Delivery-vs-Payment (DvP) settlement** on the Solana Virtual Machine (SVM) using **SPL Token-2022**.
 
 > **Clean-Room Notice:** This repository contains conceptual specifications, design trade-offs, and synthetic cost models extracted from real-world institutional RWA architecture work (**Fission Engine**). No production source code, program IDs, keys, or proprietary schemas are included.
